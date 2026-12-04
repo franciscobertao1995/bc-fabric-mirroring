@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-power your Business Central data with Microsoft Fabric</title>
+<meta name="description" content="Mirror Business Central data into Microsoft Fabric in a few clicks — then build Power BI reports, chat with your data in Microsoft 365 Copilot, and create modern reports from a prompt. No more API plumbing or Excel exports.">
+<meta property="og:title" content="AI-power your Business Central data with Microsoft Fabric">
+<meta property="og:description" content="Sync Business Central into Fabric in a few clicks, then build Power BI reports, ask Copilot questions in plain language, and create modern reports from a prompt.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#176b5b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23176b5b'/%3E%3Cpath d='M9 22V10h7a4 4 0 0 1 0 8H9m7 0a4 4 0 0 1 0 4H9' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/report.css">
+<link rel="stylesheet" href="css/copilot.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">
+      <span class="brand-mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5v14M5 5h7a4 4 0 0 1 0 7H5m7 0a4 4 0 0 1 0 7H5"/></svg></span>
+      Business Central <span style="color:var(--ink-3);font-weight:500">×</span> Fabric
+    </a>
+    <button class="nav-menu" type="button" aria-label="Menu" aria-expanded="false" data-menu><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav-links" data-links aria-label="Sections">
+      <a href="#why">Why Fabric</a>
+      <a href="#setup">Setup</a>
+      <a href="#powerbi">Power BI</a>
+      <a href="#copilot">Copilot</a>
+      <a href="#modern">Modern reports</a>
+      <a href="#videos">Videos</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><i></i>Business Central · Microsoft Fabric</span>
+      <h1>AI-power your <em>Business Central</em> data with Microsoft Fabric</h1>
+      <p class="lede">Mirror your Business Central data into Fabric in a few clicks. Then build Power BI reports, ask Microsoft 365 Copilot questions in plain language, and create modern reports from a prompt — with no API plumbing and no Excel exports.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#powerbi">Try the live report
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#setup">See how simple the setup is</a>
+      </div>
+      <ul class="hero-points">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Near real-time sync</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>One copy in OneLake</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Ready for Power BI &amp; Copilot</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual">
+      <div class="frame">
+        <div class="frame-bar"><i></i><i></i><i></i><span>Sales &amp; margin overview · CRONUS USA, Inc.</span></div>
+        <img class="hero-shot" src="assets/img/hero-report.png" alt="A Power BI sales and margin report built on Business Central data" width="1400" height="918">
+      </div>
+      <div class="float float-sync"><i></i>Synced from Business Central · 2 min ago</div>
+      <div class="float float-copilot" aria-hidden="true">
+        <div class="q">Which item categories drove the most sales last quarter?</div>
+        <div class="a"><span data-icon-copilot></span><span><b>Desks, Chairs and Conference tables</b> drove 66% of Q3 sales.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="flow rv" aria-label="Data flow: Business Central to Microsoft Fabric to Power BI and Copilot">
+      <div class="flow-node">
+        <span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="4" r="1.8"/><circle cx="12" cy="20" r="1.8"/><circle cx="4" cy="12" r="1.8"/><circle cx="20" cy="12" r="1.8"/><path d="M12 5.8v3M12 15v3.2M5.8 12h3M15 12h3.2"/></svg></span>
+        <div><b>Business Central</b><small>Sales, items, customers, ledgers</small></div>
+      </div>
+      <div class="flow-link"><i></i><i></i><span>Mirroring</span></div>
+      <div class="flow-node fabric">
+        <span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4.5-8 4.5-8-4.5L12 3Z"/><path d="m4 12 8 4.5 8-4.5M4 16.5 12 21l8-4.5"/></svg></span>
+        <div><b>Microsoft Fabric</b><small>OneLake · SQL endpoint</small></div>
+      </div>
+      <div class="flow-link"><i></i><i></i><span>Semantic model</span></div>
+      <div class="flow-node ai">
+        <span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V11M12 20V4M19 20v-6"/></svg></span>
+        <div><b>Power BI &amp; Copilot</b><small>Reports · chat · AI</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY ================= -->
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="kicker">Why mirroring</p>
+      <h2>Retire the API plumbing and the Excel exports</h2>
+      <p>Getting Business Central data into analytics has meant writing API queries or passing exports around. Mirroring replaces that with one managed flow into Fabric.</p>
+    </div>
+
+    <div class="rv">
+      <div class="seg" role="tablist" aria-label="Compare approaches">
+        <button type="button" role="tab" aria-selected="true" data-mode="today">Today: APIs &amp; Excel</button>
+        <button type="button" role="tab" aria-selected="false" data-mode="fabric" class="good">With Fabric mirroring</button>
+      </div>
+      <div class="compare" data-compare data-mode="today">
+        <ul data-compare-list></ul>
+        <figure class="cmp-fig" style="margin:0">
+          <img src="assets/img/today-vs-fabric.png" alt="Today, Power BI uses Business Central APIs. With Fabric, Business Central data is mirrored to Fabric and used by semantic models and Power BI." width="850" height="273">
+          <span class="dim top"></span><span class="dim bot"></span>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="sec soft" id="how">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <p class="kicker">How it works</p>
+      <h2>From Business Central to insight, in one flow</h2>
+      <p>Business Central writes the tables you choose into a mirrored database in Fabric. From there, the same data feeds every analytics and AI experience.</p>
+    </div>
+    <div class="arch rv"><img src="assets/img/bc2fab-architecture.png" alt="Architecture: Business Central, near real-time sync, Fabric lakehouse, and analytics and AI with Power BI and Copilot" width="1846" height="952" loading="lazy"></div>
+    <div class="cards4">
+      <article class="card rv"><div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg></div><h3>Always fresh</h3><p>An initial snapshot, then ongoing changes — on a schedule you control.</p></article>
+      <article class="card rv"><div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div><h3>One copy of the data</h3><p>Stored once in OneLake in an open format, shared by every Fabric experience.</p></article>
+      <article class="card rv"><div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V11M12 20V4M19 20v-6"/></svg></div><h3>Pick your tool</h3><p>Power BI, SQL, notebooks and pipelines all read the same synced tables.</p></article>
+      <article class="card rv"><div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3ZM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></svg></div><h3>AI-ready</h3><p>Copilot can answer questions and help build reports on top of your data.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SETUP ================= -->
+<section class="sec" id="setup">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="kicker">Setup</p>
+      <h2>Up and running in three steps</h2>
+      <p>The whole setup lives in Business Central. Click a step to see where it happens.</p>
+    </div>
+    <div class="setup">
+      <div class="steps rv" role="tablist" aria-label="Setup steps" data-steps>
+        <button class="step" type="button" role="tab" aria-selected="true" data-step="0">
+          <span class="sn">1</span><span><b>Connect to Fabric</b><span class="d">Create a mirrored database in your Fabric workspace, then connect Business Central to it with the guided setup.</span></span><i class="bar"></i>
+        </button>
+        <button class="step" type="button" role="tab" aria-selected="false" data-step="1">
+          <span class="sn">2</span><span><b>Choose companies and tables</b><span class="d">Select the companies and tables to synchronize — or start from a curated set of standard tables.</span></span><i class="bar"></i>
+        </button>
+        <button class="step" type="button" role="tab" aria-selected="false" data-step="2">
+          <span class="sn">3</span><span><b>Start synchronization</b><span class="d">Select <em>Start synchronization</em>. Business Central sends an initial snapshot and then ongoing changes — every 5 minutes in this example.</span></span><i class="bar"></i>
+        </button>
+      </div>
+      <figure class="shot rv" style="margin:0" data-shot>
+        <img src="assets/img/bc-fabric-export-setup.png" alt="The Microsoft Fabric Export Setup page in Business Central, showing the companies and tables to synchronize" width="1062" height="537" loading="lazy">
+        <span class="tag">Business Central · Microsoft Fabric Export Setup</span>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= USE CASE 1 ================= -->
+<section class="sec soft" id="powerbi">
+  <div class="wrap uc">
+    <div class="sec-head rv" style="margin-bottom:0">
+      <p class="kicker"><span class="num">1</span>Use case · Power BI reports</p>
+      <h2>Build rich Power BI reports on live Business Central data</h2>
+      <p>Once the data is in Fabric, building a semantic model and report is a familiar Power BI job — only without the extraction work. Explore the sample below: it is fully interactive.</p>
+    </div>
+    <div class="rv">
+      <div class="uc-meta"><span class="live-badge"><i></i>Live demo</span><span class="hint">Try it: click a bar to cross-filter · change a slicer · switch to dark mode</span></div>
+      <div class="frame report-frame">
+        <div class="frame-bar"><i></i><i></i><i></i><span>Power BI · Sales &amp; margin overview</span></div>
+        <div class="frame-body" id="report-live"></div>
+      </div>
+      <p class="note">Illustrative data for the CRONUS USA, Inc. demo company — not real customer data.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= USE CASE 2 ================= -->
+<section class="sec" id="copilot">
+  <div class="wrap uc">
+    <div class="sec-head rv" style="margin-bottom:0">
+      <p class="kicker"><span class="num">2</span>Use case · Microsoft 365 Copilot</p>
+      <h2>Just ask: chat with your Business Central data</h2>
+      <p>Business users don't need to open a report to get an answer. Ask a question in natural language and Copilot responds from the same governed data — with a chart to back it up.</p>
+    </div>
+    <div class="rv">
+      <div class="seg cop-tabs" role="tablist" aria-label="Copilot example">
+        <button type="button" role="tab" aria-selected="true" data-cop="example">See an example</button>
+        <button type="button" role="tab" aria-selected="false" data-cop="live">Try it yourself</button>
+      </div>
+      <div class="cop-panel" data-cop-panel="example">
+        <div class="split">
+          <div>
+            <h3>One question, one answer</h3>
+            <p>A sales manager asks about last quarter's results. Copilot reads the Business Central data in Fabric and replies with the key points and a visual.</p>
+            <div class="qcard"><small>Question</small><q>Which item categories drove the most sales last quarter, and how does gross margin compare by region?</q></div>
+            <p class="note" style="margin-top:0">Illustrative mockup using sample data.</p>
+          </div>
+          <div class="cop-fig">
+            <button class="zoomable" type="button" data-zoom="assets/img/copilot365-question.png" aria-label="Enlarge the Copilot example">
+              <img src="assets/img/copilot365-question.png" alt="Microsoft 365 Copilot answering a question about last quarter's sales by item category and gross margin by region" width="1920" height="1080" loading="lazy">
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="cop-panel" data-cop-panel="live" hidden>
+        <div class="split">
+          <div>
+            <h3>Pick a question</h3>
+            <p>Choose one of the suggested questions and watch the answer build. Every answer is computed from the same sample dataset as the report above.</p>
+            <p class="note">Demo widget — not connected to a real Copilot service.</p>
+          </div>
+          <div id="copilot-live"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= USE CASE 3 ================= -->
+<section class="sec soft" id="modern">
+  <div class="wrap uc">
+    <div class="sec-head rv" style="margin-bottom:0">
+      <p class="kicker"><span class="num">3</span>Use case · Modern reports from a prompt</p>
+      <h2>Describe the report. Let Copilot build it.</h2>
+      <p>Write what you need in plain language and get a modern Power BI report on your Business Central data. Then refine it in conversation and publish to your Fabric workspace.</p>
+    </div>
+    <div class="split rev">
+      <div class="rv cop-fig" style="border-color:var(--line)">
+        <button class="zoomable" type="button" data-zoom="assets/img/modern-report-bc.png" aria-label="Enlarge the modern report example">
+          <img src="assets/img/modern-report-bc.png" alt="A modern Power BI report created from a prompt, with a Copilot conversation on the left and a Business Central sales and margin report on the right" width="1920" height="1130" loading="lazy">
+        </button>
+      </div>
+      <div class="rv">
+        <h3>From idea to report in a conversation</h3>
+        <div class="promptbox"><small>Your prompt</small>Build a Sales &amp; margin overview from the Sales Invoice Lines, Items and Customers mirrored from Business Central. Add slicers for posting date, territory and country, and cross-filter between visuals.<span class="caret"></span></div>
+        <ol class="tl">
+          <li><span class="dot">1</span><b>Describe</b><span>Say what you want to see.</span></li>
+          <li><span class="dot">2</span><b>Generate</b><span>Copilot builds the pages, visuals and filters.</span></li>
+          <li><span class="dot">3</span><b>Refine</b><span>"Add a gross margin card" — and it's done.</span></li>
+          <li><span class="dot">4</span><b>Publish</b><span>Share with your team from Fabric.</span></li>
+        </ol>
+        <p class="note">Illustrative mockup using sample data.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VIDEOS ================= -->
+<section class="vsec" id="videos">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <p class="kicker">Watch it in action</p>
+      <h2>Prefer a walkthrough?</h2>
+      <p>Two short demos of these scenarios.</p>
+    </div>
+    <div class="vids">
+      <figure class="vid rv" style="margin:0">
+        <video controls preload="none" playsinline poster="assets/img/poster-copilot.jpg" data-video>
+          <source src="assets/video/copilot365-demo.mp4" type="video/mp4">
+        </video>
+        <figcaption class="vm"><b>Chat with your data in Microsoft 365 Copilot</b><span>Ask questions in natural language and get answers with charts.</span></figcaption>
+      </figure>
+      <figure class="vid rv" style="margin:0">
+        <video controls preload="none" playsinline poster="assets/img/poster-modern.jpg" data-video>
+          <source src="assets/video/modern-report-demo.mp4" type="video/mp4">
+        </video>
+        <figcaption class="vm"><b>Create a modern report from a prompt</b><span>Describe the report, refine it, and publish it to Fabric.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="sec" id="start" style="padding-top:24px">
+  <div class="wrap">
+    <div class="cta rv">
+      <h2>Ready to bring your Business Central data to Fabric?</h2>
+      <p>Start with the Microsoft Learn guides to prepare Fabric, connect Business Central and choose what to synchronize.</p>
+      <div class="hero-cta">
+        <a class="btn btn-light" href="https://learn.microsoft.com/en-us/dynamics365/business-central/admin-fabric" target="_blank" rel="noopener">Learn about data mirroring
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-line" href="https://learn.microsoft.com/en-us/dynamics365/business-central/admin-set-up-fabric-mirroring" target="_blank" rel="noopener">Set up mirroring</a>
+      </div>
+      <p class="cta-note">Check Microsoft Learn for the current availability, requirements and licensing of each capability.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>About the examples.</b> The reports, charts and Copilot answers on this page are illustrative mockups built on sample data for the CRONUS USA, Inc. demo company. They are not real customer data or product screenshots.</div>
+    <div>Microsoft, Business Central, Fabric, Power BI and Copilot are trademarks of the Microsoft group of companies.</div>
+  </div>
+</footer>
+
+<div class="lb" data-lightbox hidden role="dialog" aria-modal="true" aria-label="Enlarged image"><button type="button" aria-label="Close">×</button><img alt=""></div>
+
+<script src="js/data.js"></script>
+<script src="js/report.js"></script>
+<script src="js/copilot.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
